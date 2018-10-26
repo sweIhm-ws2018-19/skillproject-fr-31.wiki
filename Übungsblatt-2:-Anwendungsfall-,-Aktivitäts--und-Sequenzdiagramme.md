@@ -15,7 +15,7 @@ Diese Seite enthält Lösungen zum Übungsblatt 2.
 ### Aufgabe 6
 
 ### Aufgabe 7
-![Klassendiagram](developer/UML/Uebungsblatt02/Aufgabe7/klassendiagramm.png)
+![Klassendiagram](Uebungsblatt02/Aufgabe7/klassendiagramm.png)
 ### Aufgabe 8
 
 ### Aufgabe 9
