@@ -15,7 +15,7 @@ Diese Seite enthält Lösungen zum Übungsblatt 2.
 ### Aufgabe 6
 
 ### Aufgabe 7
-![klassendiagramm.png](klassendiagramm.png)
+![images/klassendiagramm.png](images/klassendiagramm.png)
 ### Aufgabe 8
 
 ### Aufgabe 9
