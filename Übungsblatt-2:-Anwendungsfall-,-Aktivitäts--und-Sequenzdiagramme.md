@@ -15,3 +15,6 @@
 
 ### Aufgabe 8
 ![images/UB2A8.jpg](images/UB2A8.jpg)
+
+### Aufgabe 9
+![images/UB2A9.jpg](images/UB2A9.jpg)
