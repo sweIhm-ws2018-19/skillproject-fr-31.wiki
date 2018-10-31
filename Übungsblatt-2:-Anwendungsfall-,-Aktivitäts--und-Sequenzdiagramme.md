@@ -12,3 +12,6 @@
 
 ### Aufgabe 7
 ![images/UB2A7.png](images/UB2A7.png)
+
+### Aufgabe 8
+![images/UB2A8.jpg](images/UB2A8.jpg)
