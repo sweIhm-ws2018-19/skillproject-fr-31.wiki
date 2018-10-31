@@ -7,6 +7,9 @@
 ### Aufgabe 4
 ![images/UB2A4.png](images/UB2A4.png)
 
+### Aufgabe 6
+![images/UB2A6.svg](images/UB2A6.svg)
+
 ### Aufgabe 7
 ![images/UB2A7.png](images/UB2A7.png)
 
