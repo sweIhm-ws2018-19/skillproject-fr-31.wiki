@@ -1,1 +1,0 @@
-Sidebar für das Alexa Skill Projekt
