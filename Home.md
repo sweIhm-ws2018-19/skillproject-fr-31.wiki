@@ -1,4 +1,4 @@
-<img src="images/Header.jpg" alt="Test" class="center"> 
+![images/Header.jpg](images/Header.jpg)
 
 ## Was ist Guide-Lines?
 
