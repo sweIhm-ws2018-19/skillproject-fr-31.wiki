@@ -1,0 +1,1 @@
+![Use-Case-Diagram](images/UseCaseAlexaSkill.jpg)
