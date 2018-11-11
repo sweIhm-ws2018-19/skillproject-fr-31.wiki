@@ -1,6 +1,6 @@
 ## [Home](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki)
-  * [Prototype](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Prototype-GuideLines)
-  * [Use-Case-Diagram](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Use-Case-Diagram)
+  * [Prototyp](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Prototype-GuideLines)
+  * [Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Use-Case-Diagram)
   * [Anwendungsfallbeschreibungen](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Beschreibung-der-Anwendungsf%C3%A4lle)
 ## Abgaben-IF3B
   * [Übungsblatt 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/%C3%9Cbungsblatt-1:-UML-Klassen-und-Objektdiagramme)
