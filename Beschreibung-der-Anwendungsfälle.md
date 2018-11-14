@@ -82,7 +82,7 @@
 | **Vorbedingungen** | UC 2, UC 3, UC 4, UC 5 |
 | **Eingehende Informationen** | Zieladressen und deren Benennungen |
 | **Ergebnisse** | Die Zieladressen, deren Benennungen und die zugehörigen Zielstationen werden entgegengenommen und im Benutzerprofil hinterlegt |
-| **Ablauf** | 1. Erstes Ziel eingeben<br>2. Hast du `<Adresse>`; gemeint?<br>3. Benennung erstes Ziel<br>4. Erstes Zielstation auswählen<br>5. Möchtest du ein weiteres Ziel konfigurieren? |
+| **Ablauf** | 1. Erstes Ziel eingeben<br>2. Hast du `<Adresse>` gemeint?<br>3. Benennung erstes Ziel<br>4. Erstes Zielstation auswählen<br>5. Möchtest du ein weiteres Ziel konfigurieren? |
 | **Alternativen** | 2a Ja, weiter zu 3.<br>2b Bitte wiederhole nochmal die Zieladresse!<br>4a Zweites Ziel eingeben …<br>4b Ende |
 | **Offene Punkte** |   |
 | **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl<br>12.11.2018 Änderung – Denis Angeletta |
@@ -96,7 +96,7 @@
 | **Auslöser** | Der User sagt z.B. Alexa, wie komme ich zum `<Ziel>`? |
 | **Vorbedingungen** | UC 2 |
 | **Eingehende Informationen** | Das gewünschte Ziel |
-| **Ergebnisse** | Der User erhält auf Basis der aktuellen Verkehrslage, welche Verbindung er nutzen soll, um am effektivsten sein gewünschtes Ziel zu erreichen. Alexa sagt z.B. &quot;Von `<Startstation>`; nehme die `<Transportmittel>` um `<Uhrzeit>`. Steige `<Zwischenhalt>` um und nehme die nächste `<Transportmittel>` Richtung `<Endstation>`. Steige an der `<Zielhaltestelle>` aus. Momentan gibt es keine Betriebsstörungen&quot; |
+| **Ergebnisse** | Der User erhält auf Basis der aktuellen Verkehrslage, welche Verbindung er nutzen soll, um am effektivsten sein gewünschtes Ziel zu erreichen. Alexa sagt z.B. &quot;Von `<Startstation>` nehme die `<Transportmittel>` um `<Uhrzeit>`. Steige `<Zwischenhalt>` um und nehme die nächste `<Transportmittel>` Richtung `<Endstation>`. Steige an der `<Zielhaltestelle>` aus. Momentan gibt es keine Betriebsstörungen&quot; |
 | **Ablauf** |   |
 | **Alternativen** |   |
 | **Offene Punkte** | **Die exakte Sprachführung zwischen Alexa und dem User muss noch mit dem Product Owner geklärt werden** |
