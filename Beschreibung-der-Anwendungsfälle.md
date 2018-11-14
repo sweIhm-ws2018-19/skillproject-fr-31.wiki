@@ -9,7 +9,7 @@
 | **Ablauf** | Keine |
 | **Alternativen** | Keine |
 | **Offene Punkte** |   |
-| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl12.11.2018 Änderung – Denis Angeletta |
+| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl <br> 12.11.2018 Änderung – Denis Angeletta |
 | **Sonstiges, Anmerkungen** | Die Art der Begrüßung hängt davon ab, ob der User bereits ein Benutzerprofil hinterlegt hat |
 | **Erweiterungen** | Keine |
 
@@ -24,7 +24,7 @@
 | **Ablauf** | 1. Soll die Einrichtung starten? |
 | **Alternativen** | 1a Okay &quot;Vorname&quot;, möchtest du mit der Einrichtung beginnen? (Erscheint wenn der User bereits eine Einrichtung vorgenommen hat) |
 | **Offene Punkte** |   |
-| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl12.11.2018 Änderung – Denis Angeletta |
+| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl <br> 12.11.2018 Änderung – Denis Angeletta |
 | **Sonstiges, Anmerkungen** | Wenn der User bei der Einrichtung einen Vornamen bereits eingegeben hat und den Einrichtungsassistent startet, können die Benutzerdaten überschrieben werden. |
 | **Erweiterungen** | Ermögliche es direkt in die Routenabfrage zu kommen ohne den Einrichtungsassistentin aufzurufen |
 
@@ -36,10 +36,10 @@
 | **Vorbedingungen** | UC 2 |
 | **Eingehende Informationen** | Der Vorname des Users |
 | **Ergebnisse** | Der Vorname wird vom Alexa-Skill entgegengenommen und im Benutzerkonto gespeichert |
-| **Ablauf** | 1. Vorname eingeben2. War \&lt;Vorname\&gt; deine Eingabe? |
+| **Ablauf** | 1. Vorname eingeben<br>2. War `<Vorname>` deine Eingabe? |
 | **Alternativen** | 2a Reprompt Message (User soll seinen Vornamen nochmals eingeben) |
 | **Offene Punkte** | keine |
-| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl12.11.2018 Änderung – Denis Angeletta |
+| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl<br>12.11.2018 Änderung – Denis Angeletta |
 | **Sonstiges, Anmerkungen** | keine |
 | **Erweiterungen** | keine |
 
@@ -51,10 +51,10 @@
 | **Vorbedingungen** | UC 2, UC 3 |
 | **Eingehende Informationen** | Heimatadresse und dessen Benennung |
 | **Ergebnisse** | Die Heimatadresse, dessen Benennung und die Startstation werden im Benutzerprofil für die Weiterverwendung hinterlegt |
-| **Ablauf** | 1. GPS Ortung für Heimatadresse erwünscht?2. Heimatadresse benennen3. Startstation auswählen |
-| **Alternativen** | 1a Heimatadresse eingeben1b Heimatadresse per GPS bestimmen |
+| **Ablauf** | 1. GPS Ortung für Heimatadresse erwünscht?<br>2. Heimatadresse benennen<br>3. Startstation auswählen |
+| **Alternativen** | 1a Heimatadresse eingeben<br>1b Heimatadresse per GPS bestimmen |
 | **Offene Punkte** | Keine |
-| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl12.11.2018 Änderung – Denis Angeletta |
+| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl<br>12.11.2018 Änderung – Denis Angeletta |
 | **Sonstiges, Anmerkungen** | Keine |
 | **Erweiterungen** | Keine |
 
@@ -69,7 +69,7 @@
 | **Ablauf** | Der User gibt per Spracheingabe sein bevorzugtes Transportmittel ein |
 | **Alternativen** | keine |
 | **Offene Punkte** | keine |
-| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl12.11.2018 Änderung – Denis Angeletta |
+| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl<br>12.11.2018 Änderung – Denis Angeletta |
 | **Sonstiges, Anmerkungen** | - Zur Auswahl stehen BUS, U-BAHN, TRAM, S-BAHN |
 | **Erweiterungen** | keine |
 
@@ -82,10 +82,10 @@
 | **Vorbedingungen** | UC 2, UC 3, UC 4, UC 5 |
 | **Eingehende Informationen** | Zieladressen und deren Benennungen |
 | **Ergebnisse** | Die Zieladressen, deren Benennungen und die zugehörigen Zielstationen werden entgegengenommen und im Benutzerprofil hinterlegt |
-| **Ablauf** | 1. Erstes Ziel eingeben2. Hast du \&lt;Adresse\&gt; gemeint?3. Benennung erstes Ziel4. Erstes Zielstation auswählen5. Möchtest du ein weiteres Ziel konfigurieren? |
-| **Alternativen** | 2a Ja, weiter zu 3.2b Bitte wiederhole nochmal die Zieladresse!4a Zweites Ziel eingeben …4b Ende |
+| **Ablauf** | 1. Erstes Ziel eingeben<br>2. Hast du `<Adresse>`; gemeint?<br>3. Benennung erstes Ziel<br>4. Erstes Zielstation auswählen<br>5. Möchtest du ein weiteres Ziel konfigurieren? |
+| **Alternativen** | 2a Ja, weiter zu 3.<br>2b Bitte wiederhole nochmal die Zieladresse!<br>4a Zweites Ziel eingeben …<br>4b Ende |
 | **Offene Punkte** |   |
-| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl12.11.2018 Änderung – Denis Angeletta |
+| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl<br>12.11.2018 Änderung – Denis Angeletta |
 | **Sonstiges, Anmerkungen** | - Die Zielstationen werden mit GPS ermittelt |
 | **Erweiterungen** | Eventuell die Begrenzung von drei möglichen gespeicherten Zielen erhöhen |
 
@@ -93,15 +93,15 @@
 | --- | --- |
 | **Kurzbeschreibung** | Der User ruft den Alexa Skill auf und nennt eines der Ziele, die in seinem Benutzerprofil hinterlegt sind |
 | **Akteure** | User |
-| **Auslöser** | Der User sagt z.B. &quot;Alexa, wie komme ich zum \&lt;Ziel\&gt;?&quot; |
+| **Auslöser** | Der User sagt z.B. Alexa, wie komme ich zum `<Ziel>`? |
 | **Vorbedingungen** | UC 2 |
 | **Eingehende Informationen** | Das gewünschte Ziel |
-| **Ergebnisse** | Der User erhält auf Basis der aktuellen Verkehrslage, welche Verbindung er nutzen soll, um am effektivsten sein gewünschtes Ziel zu erreichen. Alexa sagt z.B. &quot;Von \&lt;Startstation\&gt; nehme die \&lt;Transportmittel\&gt; um \&lt;Uhrzeit\&gt;. Steige \&lt;Zwischenhalt\&gt; um und nehme die nächste \&lt;Transportmittel\&gt; Richtung \&lt;Endstation\&gt;. Steige an der \&lt;Zielhaltestelle\&gt; aus. Momentan gibt es keine Betriebsstörungen&quot; |
+| **Ergebnisse** | Der User erhält auf Basis der aktuellen Verkehrslage, welche Verbindung er nutzen soll, um am effektivsten sein gewünschtes Ziel zu erreichen. Alexa sagt z.B. &quot;Von `<Startstation>`; nehme die `<Transportmittel>` um `<Uhrzeit>`. Steige `<Zwischenhalt>` um und nehme die nächste `<Transportmittel>` Richtung `<Endstation>`. Steige an der `<Zielhaltestelle>` aus. Momentan gibt es keine Betriebsstörungen&quot; |
 | **Ablauf** |   |
 | **Alternativen** |   |
 | **Offene Punkte** | **Die exakte Sprachführung zwischen Alexa und dem User muss noch mit dem Product Owner geklärt werden** |
-| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl12.11.2018 Änderung – Denis Angeletta |
-| **Sonstiges, Anmerkungen** | - Das gewünschte Ziel wird anhand des Namens bei der Einrichtung identifiziert- Verspätungen, Baustellen etc. sollen dabei berücksichtigt werden |
+| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl<br>12.11.2018 Änderung – Denis Angeletta |
+| **Sonstiges, Anmerkungen** | - Das gewünschte Ziel wird anhand des Namens bei der Einrichtung identifiziert<br>- Verspätungen, Baustellen etc. sollen dabei berücksichtigt werden |
 | **Erweiterungen** | Keine |
 
 | **Name** | Aufruf Hilfefunktion (UC 8) |
@@ -115,6 +115,6 @@
 | **Ablauf** | Der User frägt nach Informationen zu dem gewünschten Einrichtungsschritt |
 | **Alternativen** | Keine |
 | **Offene Punkte** | Keine |
-| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl12.11.2018 Änderung – Denis Angeletta |
+| **Änderungshistorie** | 10.11.2018 erstellt – Aaron Schredl<br>12.11.2018 Änderung – Denis Angeletta |
 | **Sonstiges, Anmerkungen** | Keine |
 | **Erweiterungen** | - Wenn bereits eine Konfiguration vorgenommen wurde, kann die Hilfefunktion die aktuellen Daten ausgeben |
