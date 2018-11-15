@@ -1,0 +1,1 @@
+![Fachklassenmodell(Analysemodell)](images/Fachklassenmodell(Analysemodell))
