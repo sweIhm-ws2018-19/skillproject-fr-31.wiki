@@ -4,7 +4,8 @@
   * [Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Use-Case-Diagram)
   * [Anwendungsfallbeschreibungen](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Beschreibung-der-Anwendungsf%C3%A4lle)
   * [Fachklassenmodell (Analyseklassenmodell)](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Fachklassenmodell-(Analyseklassenmodell))
-## Sprint 1
+## [Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Sprint-1)
 ## Abgaben-IF3B
   * [Übungsblatt 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/%C3%9Cbungsblatt-1:-UML-Klassen-und-Objektdiagramme)
   * [Übungsblatt 2](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/%C3%9Cbungsblatt-2:-Anwendungsfall-,-Aktivit%C3%A4ts--und-Sequenzdiagramme)
+
