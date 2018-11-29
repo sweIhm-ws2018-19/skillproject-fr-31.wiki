@@ -1,4 +1,4 @@
-## Sprintziel:<br>
+### Sprintziel:<br>
 -Speicherung von Variablen wie beispielsweise des Vornamens in der DynamoDB<br>
 -Auslesen von Variablen aus der DynamoDB und Weiterverarbeitung dieser<br>
 -Einrichtung einer Begrüßung<br>
