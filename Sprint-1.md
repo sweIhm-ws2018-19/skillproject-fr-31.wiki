@@ -5,4 +5,4 @@
 -Aufruf der Hilfefunktion mit Reply zu den jeweiligen Optionen<br>
 
 ### Teameinteilung:<br>
--Die Teamaufteilung erfolgt per Assignee der jeweiligeen Isues
+-Die Teamaufteilung erfolgt per Assignee der jeweiligen Issues
