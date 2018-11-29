@@ -8,5 +8,3 @@ Der Benutzer wird mit seinem Vornamen begrüßt und kann dann anschließend eine
 Falls Nein:<br>
 Nutzer wird gezwungen den Einrichtungsassistenten aufzurufen oder den Skill zu verlassen
 <br>
-Sequenzdiagramm Stand Sprint 1: (29.11.2018 - Aaron Schredl)
-![images\Datenbankanbindung.pgn)
