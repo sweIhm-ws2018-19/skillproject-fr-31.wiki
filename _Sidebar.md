@@ -5,10 +5,9 @@
   * [Anwendungsfallbeschreibungen](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Beschreibung-der-Anwendungsf%C3%A4lle)
   * [Fachklassenmodell (Analyseklassenmodell)](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Fachklassenmodell-(Analyseklassenmodell))
 ## [Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Sprint-1)
-  * [Begrüßung (UC 1)](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Begr%C3%BC%C3%9Fung-(UC-1))
+  * [Begrüßung und Vornamen auslesen (UC 1)](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Begr%C3%BC%C3%9Fung-und-Vornamen-auslesen(UC-1))
   * [Ersteinrichtung Benutzerkonto (UC 2)](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Ersteinrichtung-Benutzerkonto-(UC-2))
   * [Vorname eingeben (UC 3)](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Vorname-eingeben-(UC-3))
-  * [Vorname auslesen](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Vorname-auslesen)
   * [Aufruf Hilfefunktion (UC 8)](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Aufruf-Hilfefunktion-(UC-8))
 ## Abgaben-IF3B
   * [Übungsblatt 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/%C3%9Cbungsblatt-1:-UML-Klassen-und-Objektdiagramme)
