@@ -1,0 +1,1 @@
+![Ablauf Hilfefunktion](images/helpfunctionActivityDiagram.jpg)
