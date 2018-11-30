@@ -1,5 +1,5 @@
 ### Sprintziel:<br>
-- Komplette Einrichtung des Benutzerkontos(inkl. Heimadrsse, Zieladressen)
+- Komplette Einrichtung des Benutzerkontos(inkl. Heimadresse, Zieladressen)
 - Überprüfung ob Benutzerprofil existiert
 
-Die komplette Einrichtung des Benutzerprofils ist dann möglich.
+Das Einlesen der Adressen (Heimadresse, Zieladresse), welche mittels HERE-API ermittelt werden, ist über die DynamoDB möglich.
