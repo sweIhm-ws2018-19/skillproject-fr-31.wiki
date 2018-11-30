@@ -8,3 +8,5 @@ Der Benutzer wird mit seinem Vornamen begrüßt und kann dann anschließend eine
 Falls Nein:<br>
 Nutzer wird gezwungen den Einrichtungsassistenten aufzurufen oder den Skill zu verlassen
 <br>
+
+![Ablauf Begrüßung](images/S1UC1.png)
