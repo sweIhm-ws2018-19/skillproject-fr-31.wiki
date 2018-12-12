@@ -1,5 +1,5 @@
-###HERE-Api Hilfsklasse
+### HERE-Api Hilfsklasse
 
-Wir haben eine Coordinates Hilfsklasse, welche die Adressen, welche aus der Datenbank entnommen werden als Input erhält.<br>
+Wir haben eine Coordinate Hilfsklasse, welche die Adressen, welche aus der Datenbank entnommen werden als Input erhält.<br>
 Mit Hilfe dieser Adressen wird eine Abfrage an die HERE-API gestellt. Diese Abfrage gibt eine Map zurück, in der 0-5 Stationen enthalten sind. (Die Map wird mit Stationen gefüllt, die sich in einem Maximalradius von 500 Metern um die angegebene Adresse befinden).<br>
 Unter diesen Stationen wird die günstigste vom User gewählt und mit dieser weiter fortgefahren.
