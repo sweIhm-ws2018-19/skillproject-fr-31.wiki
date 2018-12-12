@@ -1,0 +1,1 @@
+Die Ersteinrichtung des Benutzerkontos beinhaltet nun den Namen des Users, die Startadresse und bis zu 3 Zieladressen.
