@@ -1,1 +1,1 @@
-Es können bis zu 3 Zieladressen vom User eingegeben und benannt werden. Diese sollen dazu dienen, später zur einfachen Routenfindung eingesetzt zu werden.
+Es können bis zu 3 Zieladressen vom User eingegeben und benannt werden. Diese sollen dazu dienen, später zur einfachen Routenfindung eingesetzt zu werden. Der User gibt dabei eine Straße, eine Hausnummer und eine Stadt ein. Damit wird dann die Adresse zusammengebaut und unter der Alias, welches der User vergibt ebenfalls zu seinem Profil in die Datenbank gespeichert.
