@@ -1,9 +1,10 @@
 ### Sprintziel:<br>
-- Komplette Einrichtung des Benutzerkontos (inkl. Heimadresse, Zieladressen)
-- Überprüfung ob Benutzerprofil existiert
+- Komplette Einrichtung des Benutzerkontos (inkl. Heimadresse (falls nicht mithilfe der Geräteadresse bereits vorhanden), Zieladressen)
+- Überprüfung ob Benutzerprofil existiert (inklusive Permissions für die Heimadresse)
 - Erfragen einer Route zu einem der gespeicherten Ziele
+- Alexa Response aus die berechnete Route
 
-Das Einlesen/Auslesen der Adressen (Heimadresse, Zieladresse), welche mittels HERE-API ermittelt werden, ist über die DynamoDB möglich.
+Das Einlesen/Auslesen der Adressen (Heimadresse, Zieladresse, Errechnete Stationen), welche mittels HERE-API ermittelt werden, ist über die DynamoDB möglich.
 
 ### Teameinteilung:<br>
 -Die Teamaufteilung erfolgt per Assignee der jeweiligen Issues
