@@ -1,0 +1,1 @@
+Als Nutzer möchte man nach erfolgreicher Einrichtung des Benutzerprofils, die nächste Fahrt zum gewünschten Ziel erfragen können. Der Alexa-Skill untersucht mittels Schnittstelle und dem vorhandenen Benutzerprofil die aktuelle Verkehrslage und teilt dem Nutzer die effektivste Route mit.
