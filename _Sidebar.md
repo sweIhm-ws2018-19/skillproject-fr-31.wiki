@@ -15,6 +15,9 @@
   * [Zieladresse und Zielstation festlegen (UC 6)](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Zieladresse-und-Zielstation-festlegen-(UC-6))
   * [HERE-API Abfrage](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/HERE-API-Abfrage)
 ## [Sprint 3](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Sprint-3)
+* [Ersteinrichtung Benutzerkonto (UC 2)](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Ersteinrichtung-Benutzerkonto-2.1-(UC-2))
+  * [Heimatadresse und Startstation einrichten (UC 4)](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Heimatadresse-und-Startstation-einrichten-2-(UC-4))
+  * [Zieladresse und Zielstation festlegen (UC 6)](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/Zieladresse-und-Zielstation-festlegen-2-(UC-6))
 ## Abgaben-IF3B
   * [Übungsblatt 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/%C3%9Cbungsblatt-1:-UML-Klassen-und-Objektdiagramme)
   * [Übungsblatt 2](https://github.com/sweIhm-ws2018-19/skillproject-fr-31/wiki/%C3%9Cbungsblatt-2:-Anwendungsfall-,-Aktivit%C3%A4ts--und-Sequenzdiagramme)
