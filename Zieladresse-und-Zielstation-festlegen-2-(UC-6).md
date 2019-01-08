@@ -1,1 +1,4 @@
-Es können bis zu 3 Zieladressen vom User eingegeben und benannt werden. Diese sollen dazu dienen, später zur einfachen Routenfindung eingesetzt zu werden. Der User gibt dabei eine Straße, eine Hausnummer und eine Stadt ein. Damit wird dann die Adresse zusammengebaut und unter der Alias, welches der User vergibt ebenfalls zu seinem Profil in die Datenbank gespeichert.
+Es kann eine beliebige Anzahl an Zieladressen vom User eingegeben und benannt werden. Bei der späteren Routeberechnung soll der User lediglich sagen können:"Ich möchte zum <destination_name>". 
+
+Der User gibt bei der Einrichtung eine Straße, Hausnummer und Stadt an. Die HereAPI gibt dann die fünf - zur genannten Adresse - nächsten Zielstation aus. Der User bestimmt die gewünschte Zielhaltestelle und gibt diese einen benutzerdefinierten Namen. Die Koordinaten dieser Zielstation werden dann unter dem benutzerdefinierten Namen in der Datenbank gespeichert.
+
