@@ -1,2 +1,3 @@
 Die Heimatadresse wird aus der Datenbank entnommen  und per HERE - Abfrage wird die Startstation berechnet und als Heimadresse festgelegt.
 
+Die Einrichtung der Heimatadresse identisch zur Einrichtung der Zieladressen ab. Auf die Einrichtung einer Startstation wurde verzichtet. Der User wird nach Straße, Hausnummer und Stadt gefragt. Die daraus berechneten Koordinaten (longitude, latitude) werden in der Datenbank gespeichert.
