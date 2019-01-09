@@ -1,1 +1,1 @@
-Die Heimatadresse wird aus der Geräteadresse des Alexa-Devices entnommen und per HERE - Abfrage wird die Startstation ermittelt.
+Die Heimatadresse wird vom User erfragt und in der Datenbank gespeichert. Die Startstation wird nicht ermittelt, da sich der Product Owner nachträglich gegen das Feature entschieden hat.
