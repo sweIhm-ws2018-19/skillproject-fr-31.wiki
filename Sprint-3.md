@@ -23,4 +23,4 @@ Das Einlesen/Auslesen der Adressen (Heimadresse, Zieladresse, Errechnete Station
 
 ### Aktivitätsdiagramm:
 ![Aktivitätsdiagramm](images/Guidelines_aktivitätsdia.svg)
-<img src="images/controllers_brief.svg">
+<img src="images/Guidelines_aktivitätsdia.svg">
