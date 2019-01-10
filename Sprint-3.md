@@ -20,3 +20,6 @@ Das Einlesen/Auslesen der Adressen (Heimadresse, Zieladresse, Errechnete Station
 
 ### Fachklassenmodell:
 ![images/Klassendiagramm.png](images/Klassendiagramm.png)
+
+### Aktivitätsdiagramm:
+![images/Guidelines_activitätsdia.svg](images/Guidelines_activitätsdia.svg)
