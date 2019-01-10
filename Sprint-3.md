@@ -8,7 +8,7 @@
 Das Einlesen/Auslesen der Adressen (Heimadresse, Zieladresse, Errechnete Stationen), welche mittels HERE-API ermittelt werden, ist über die DynamoDB möglich.
 
 ### Teameinteilung:<br>
--Die Teamaufteilung erfolgt per Assignee der jeweiligen Issues
+- Die Teamaufteilung erfolgt per Assignee der jeweiligen Issues
 
 ### Wesentliche User Stories:<br>
 | Name der User Story        | User Story           | Akzeptanzkriterien  |
@@ -22,5 +22,4 @@ Das Einlesen/Auslesen der Adressen (Heimadresse, Zieladresse, Errechnete Station
 ![images/Klassendiagramm.png](images/Klassendiagramm.png)
 
 ### Aktivitätsdiagramm:
-images/Guidelines_aktivitätsdia.svg
-![Aktivitätsdiagramm](images/Klassendiagramm.png)
+![Aktivitätsdiagramm](images/Guidelines_aktivitätsdia.svg)
